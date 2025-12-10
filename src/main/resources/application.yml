@@ -14,7 +14,7 @@ spring:
   mode: HTML
   suffix: .html
  datasource:
-  url: jdbc:oracle:thin:@localhost:1521:XE
+  url: jdbc:oracle:thin:@192.168.56.1:1521:XE
   username: hr
   password: happy
   driver-class-name: oracle.jdbc.driver.OracleDriver
